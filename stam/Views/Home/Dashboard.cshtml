@@ -1,0 +1,53 @@
+﻿@{
+    ViewData["Title"] = "Dashboard";
+}
+
+<h2 class="mb-4 ">Your Responsibility</h2>
+
+<div class="list-group w-50">
+
+    @if (User.IsInRole("HR"))
+    {
+        <a href="/OrganizationalStructure/Index" class="list-group-item list-group-item-action list-group-item-info mb-2 rounded">
+            See Organizational Structure
+        </a>
+
+        <a href="/UserRequests/Index" class="list-group-item list-group-item-action list-group-item-secondary mb-2 rounded">
+            Review User Registrations
+        </a>
+
+        <a href="/StampRequests/RequestsToExecute" class="list-group-item list-group-item-action list-group-item-dark mb-2 rounded">
+            Approve and Complete Stamp Requests
+        </a>
+    }
+
+    @if (User.IsInRole("DepartmentManager"))
+    {
+        <a href="/StampRequests/PendingApprovals" class="list-group-item list-group-item-action list-group-item-info mb-2 rounded">
+            Review Other Sections and Units Stamp Requests
+        </a>
+
+        <a href="/StampRequests/Create" class="list-group-item list-group-item-action list-group-item-secondary mb-2 rounded">
+            Create New Stamp Request
+        </a>
+
+        <a href="/StampRequests/MyRequests" class="list-group-item list-group-item-action list-group-item-dark mb-2 rounded text-white">
+            See My Requests
+        </a>
+    }
+
+    @if (User.IsInRole("SectionHead") || User.IsInRole("UnitHead"))
+    {
+        <a href="/StampRequests/Create" class="list-group-item list-group-item-action list-group-item-light mb-2 rounded">
+            Create New Stamp Request
+        </a>
+
+        <a href="/StampRequests/MyRequests" class="list-group-item list-group-item-action list-group-item-secondary mb-2 rounded">
+            See My Requests
+        </a>
+    }
+
+    <form method="post" asp-controller="Account" asp-action="Logout" class="mt-4">
+        <button type="submit" class="btn btn-danger w-100">Logout</button>
+    </form>
+</div>

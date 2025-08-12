@@ -1,0 +1,45 @@
+﻿@model List<s.Models.ApplicationUser> 
+<h2>Registration Requests</h2>
+
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Department</th>
+            <th>National ID</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var user in Model)
+        {
+            <tr>
+                <td>@user.FullName</td>
+                <td>@user.Email</td>
+                <td>@user.Department</td>
+                <td>@user.NationalId</td>
+                <td>
+                    <form asp-action="Approve" method="post" style="display:inline;">
+                        <input type="hidden" name="id" value="@user.Id" />
+                        <select name="role" required>
+                            <option value="">Select Role</option>
+                            <option value="DepartmentManager">Department Manager</option>
+                            <option value="SectionHead">Section Head</option>
+                            <option value="UnitHead">Unit Head</option>
+                        </select>
+                        <button type="submit" class="btn btn-success btn-sm">Approve</button>
+                    </form>
+
+                    <form asp-action="Reject" method="post" style="display:inline; margin-right:10px;">
+                        <input type="hidden" name="id" value="@user.Id" />
+                        <input type="text" name="reason" placeholder="Rejection Reason" required />
+                        <button type="submit" class="btn btn-danger btn-sm">Reject</button>
+                    </form>
+                </td>
+            </tr>
+        }
+        
+
+    </tbody>
+</table>

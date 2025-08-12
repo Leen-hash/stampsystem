@@ -1,0 +1,45 @@
+﻿@model List<s.Models.StampRequest>
+
+<h2 class="mb-4">Request Execution Management</h2>
+
+<p>Total Requests: <strong>@Model?.Count()</strong></p>
+
+@if (Model == null || !Model.Any())
+{
+    <p class="alert alert-info">No requests at the moment.</p>
+}
+else
+{
+    <div class="container">
+        <!-- Header row -->
+        <div class="row fw-bold border-bottom pb-2 mb-3">
+            <div class="col-2">Order Number</div>
+            <div class="col-3">Stamp Type</div>
+            <div class="col-3">Current Status</div>
+            <div class="col-4">Change Status</div>
+        </div>
+
+        <!-- Data rows -->
+        @foreach (var request in Model)
+        {
+            <div class="row align-items-center mb-3 border-bottom pb-2">
+                <div class="col-2">@request.Id</div>
+                <div class="col-3">@request.StampType</div>
+                <div class="col-3">@request.Status</div>
+                <div class="col-4">
+                    <form asp-action="UpdateStatus" method="post" class="d-flex gap-2">
+                        <input type="hidden" name="id" value="@request.Id" />
+                        <select name="newStatus" class="form-select form-select-sm" required>
+                            <option disabled selected value="">Select new status</option>
+                            <option value="In Progress">In Progress</option>
+                            <option value="Ready for receipt">Ready for receipt</option>
+                            <option value="Delivered">Delivered</option>
+                        </select>
+                        <button type="submit" class="btn btn-primary btn-sm">Update</button>
+                    </form>
+                </div>
+            </div>
+        }
+    </div>
+}
+

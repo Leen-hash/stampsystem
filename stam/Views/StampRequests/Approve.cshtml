@@ -1,0 +1,26 @@
+﻿@using s.Models
+@model StampRequest
+
+<h2 class="mb-4 ">Request Details</h2>
+
+<div class="mb-3">
+    <strong>Stamp Type:</strong>
+    <p>@Model.StampType</p>
+</div>
+
+<div class="mb-3">
+    <strong>Purpose:</strong>
+    <p>@Model.Purpose</p>
+</div>
+
+<form asp-action="ApproveOrReject" method="post">
+    <input type="hidden" name="requestId" value="@Model.Id" />
+
+    <div class="mb-3">
+        <label for="comment" class="form-label">Your Comments:</label>
+        <textarea id="comment" name="comment" class="form-control" rows="3" placeholder="Enter your comments here..."></textarea>
+    </div>
+
+    <button type="submit" name="decision" value="approve" class="btn btn-success me-2">Approve</button>
+    <button type="submit" name="decision" value="reject" class="btn btn-danger">Reject</button>
+</form>

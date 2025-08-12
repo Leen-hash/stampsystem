@@ -1,0 +1,31 @@
+﻿@model List<StampRequest>
+@using s.Models
+
+<h2>Requests Awaiting Your Approval</h2>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>Request ID</th>
+            <th>Stamp Type</th>
+            <th>Purpose</th>
+            <th>Details</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var request in Model)
+        {
+            <tr>
+                <td>@request.Id</td>
+                <td>@request.StampType</td>
+                <td>@request.Purpose</td>
+                <td>
+                    <a asp-action="Approve" asp-route-id="@request.Id" class="btn btn-primary">View</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+
+

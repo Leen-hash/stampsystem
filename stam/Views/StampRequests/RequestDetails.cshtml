@@ -1,0 +1,13 @@
+﻿
+@using s.Models
+@model StampRequest
+
+<h2>Request Details</h2>
+<p><strong>Stamp Type:</strong> @Model.StampType</p>
+<p><strong>Purpose:</strong> @Model.Purpose</p>
+<p><strong>Current Status:</strong> @Model.Status</p>
+
+@if (Model.Status == "Rejected")
+{
+    <p style="color:red;"><strong>Rejection Reason:</strong> @Model.Comments</p>
+}

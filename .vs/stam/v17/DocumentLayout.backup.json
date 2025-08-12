@@ -1,0 +1,878 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\lzamil\\Desktop\\stam\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{62DCEF00-69C8-4AF8-8FA6-8943C724795B}|stam\\stam.csproj|c:\\users\\lzamil\\desktop\\stam\\stam\\controllers\\userrequestscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62DCEF00-69C8-4AF8-8FA6-8943C724795B}|stam\\stam.csproj|solutionrelative:stam\\controllers\\userrequestscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62DCEF00-69C8-4AF8-8FA6-8943C724795B}|stam\\stam.csproj|c:\\users\\lzamil\\desktop\\stam\\stam\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62DCEF00-69C8-4AF8-8FA6-8943C724795B}|stam\\stam.csproj|solutionrelative:stam\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62DCEF00-69C8-4AF8-8FA6-8943C724795B}|stam\\stam.csproj|c:\\users\\lzamil\\desktop\\stam\\stam\\models\\unit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62DCEF00-69C8-4AF8-8FA6-8943C724795B}|stam\\stam.csproj|solutionrelative:stam\\models\\unit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62DCEF00-69C8-4AF8-8FA6-8943C724795B}|stam\\stam.csproj|c:\\users\\lzamil\\desktop\\stam\\stam\\models\\stamprequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62DCEF00-69C8-4AF8-8FA6-8943C724795B}|stam\\stam.csproj|solutionrelative:stam\\models\\stamprequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62DCEF00-69C8-4AF8-8FA6-8943C724795B}|stam\\stam.csproj|c:\\users\\lzamil\\desktop\\stam\\stam\\models\\section.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62DCEF00-69C8-4AF8-8FA6-8943C724795B}|stam\\stam.csproj|solutionrelative:stam\\models\\section.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62DCEF00-69C8-4AF8-8FA6-8943C724795B}|stam\\stam.csproj|c:\\users\\lzamil\\desktop\\stam\\stam\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62DCEF00-69C8-4AF8-8FA6-8943C724795B}|stam\\stam.csproj|solutionrelative:stam\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62DCEF00-69C8-4AF8-8FA6-8943C724795B}|stam\\stam.csproj|c:\\users\\lzamil\\desktop\\stam\\stam\\models\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62DCEF00-69C8-4AF8-8FA6-8943C724795B}|stam\\stam.csproj|solutionrelative:stam\\models\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62DCEF00-69C8-4AF8-8FA6-8943C724795B}|stam\\stam.csproj|c:\\users\\lzamil\\desktop\\stam\\stam\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62DCEF00-69C8-4AF8-8FA6-8943C724795B}|stam\\stam.csproj|solutionrelative:stam\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62DCEF00-69C8-4AF8-8FA6-8943C724795B}|stam\\stam.csproj|c:\\users\\lzamil\\desktop\\stam\\stam\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{62DCEF00-69C8-4AF8-8FA6-8943C724795B}|stam\\stam.csproj|solutionrelative:stam\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62DCEF00-69C8-4AF8-8FA6-8943C724795B}|stam\\stam.csproj|c:\\users\\lzamil\\desktop\\stam\\stam\\views\\userrequests\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{62DCEF00-69C8-4AF8-8FA6-8943C724795B}|stam\\stam.csproj|solutionrelative:stam\\views\\userrequests\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62DCEF00-69C8-4AF8-8FA6-8943C724795B}|stam\\stam.csproj|c:\\users\\lzamil\\desktop\\stam\\stam\\views\\units\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{62DCEF00-69C8-4AF8-8FA6-8943C724795B}|stam\\stam.csproj|solutionrelative:stam\\views\\units\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62DCEF00-69C8-4AF8-8FA6-8943C724795B}|stam\\stam.csproj|c:\\users\\lzamil\\desktop\\stam\\stam\\views\\stamprequests\\requeststoexecute.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{62DCEF00-69C8-4AF8-8FA6-8943C724795B}|stam\\stam.csproj|solutionrelative:stam\\views\\stamprequests\\requeststoexecute.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62DCEF00-69C8-4AF8-8FA6-8943C724795B}|stam\\stam.csproj|c:\\users\\lzamil\\desktop\\stam\\stam\\views\\stamprequests\\requestdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{62DCEF00-69C8-4AF8-8FA6-8943C724795B}|stam\\stam.csproj|solutionrelative:stam\\views\\stamprequests\\requestdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62DCEF00-69C8-4AF8-8FA6-8943C724795B}|stam\\stam.csproj|c:\\users\\lzamil\\desktop\\stam\\stam\\views\\stamprequests\\pendingapprovals.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{62DCEF00-69C8-4AF8-8FA6-8943C724795B}|stam\\stam.csproj|solutionrelative:stam\\views\\stamprequests\\pendingapprovals.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62DCEF00-69C8-4AF8-8FA6-8943C724795B}|stam\\stam.csproj|c:\\users\\lzamil\\desktop\\stam\\stam\\views\\stamprequests\\myrequests.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{62DCEF00-69C8-4AF8-8FA6-8943C724795B}|stam\\stam.csproj|solutionrelative:stam\\views\\stamprequests\\myrequests.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62DCEF00-69C8-4AF8-8FA6-8943C724795B}|stam\\stam.csproj|c:\\users\\lzamil\\desktop\\stam\\stam\\views\\stamprequests\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{62DCEF00-69C8-4AF8-8FA6-8943C724795B}|stam\\stam.csproj|solutionrelative:stam\\views\\stamprequests\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62DCEF00-69C8-4AF8-8FA6-8943C724795B}|stam\\stam.csproj|c:\\users\\lzamil\\desktop\\stam\\stam\\views\\stamprequests\\approve.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{62DCEF00-69C8-4AF8-8FA6-8943C724795B}|stam\\stam.csproj|solutionrelative:stam\\views\\stamprequests\\approve.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62DCEF00-69C8-4AF8-8FA6-8943C724795B}|stam\\stam.csproj|c:\\users\\lzamil\\desktop\\stam\\stam\\views\\sections\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{62DCEF00-69C8-4AF8-8FA6-8943C724795B}|stam\\stam.csproj|solutionrelative:stam\\views\\sections\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62DCEF00-69C8-4AF8-8FA6-8943C724795B}|stam\\stam.csproj|c:\\users\\lzamil\\desktop\\stam\\stam\\views\\sections\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{62DCEF00-69C8-4AF8-8FA6-8943C724795B}|stam\\stam.csproj|solutionrelative:stam\\views\\sections\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62DCEF00-69C8-4AF8-8FA6-8943C724795B}|stam\\stam.csproj|c:\\users\\lzamil\\desktop\\stam\\stam\\views\\sections\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{62DCEF00-69C8-4AF8-8FA6-8943C724795B}|stam\\stam.csproj|solutionrelative:stam\\views\\sections\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62DCEF00-69C8-4AF8-8FA6-8943C724795B}|stam\\stam.csproj|c:\\users\\lzamil\\desktop\\stam\\stam\\views\\sections\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{62DCEF00-69C8-4AF8-8FA6-8943C724795B}|stam\\stam.csproj|solutionrelative:stam\\views\\sections\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62DCEF00-69C8-4AF8-8FA6-8943C724795B}|stam\\stam.csproj|c:\\users\\lzamil\\desktop\\stam\\stam\\views\\sections\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{62DCEF00-69C8-4AF8-8FA6-8943C724795B}|stam\\stam.csproj|solutionrelative:stam\\views\\sections\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62DCEF00-69C8-4AF8-8FA6-8943C724795B}|stam\\stam.csproj|c:\\users\\lzamil\\desktop\\stam\\stam\\views\\organizationalstructure\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{62DCEF00-69C8-4AF8-8FA6-8943C724795B}|stam\\stam.csproj|solutionrelative:stam\\views\\organizationalstructure\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62DCEF00-69C8-4AF8-8FA6-8943C724795B}|stam\\stam.csproj|c:\\users\\lzamil\\desktop\\stam\\stam\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{62DCEF00-69C8-4AF8-8FA6-8943C724795B}|stam\\stam.csproj|solutionrelative:stam\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62DCEF00-69C8-4AF8-8FA6-8943C724795B}|stam\\stam.csproj|c:\\users\\lzamil\\desktop\\stam\\stam\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{62DCEF00-69C8-4AF8-8FA6-8943C724795B}|stam\\stam.csproj|solutionrelative:stam\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62DCEF00-69C8-4AF8-8FA6-8943C724795B}|stam\\stam.csproj|c:\\users\\lzamil\\desktop\\stam\\stam\\views\\home\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{62DCEF00-69C8-4AF8-8FA6-8943C724795B}|stam\\stam.csproj|solutionrelative:stam\\views\\home\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62DCEF00-69C8-4AF8-8FA6-8943C724795B}|stam\\stam.csproj|c:\\users\\lzamil\\desktop\\stam\\stam\\views\\departments\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{62DCEF00-69C8-4AF8-8FA6-8943C724795B}|stam\\stam.csproj|solutionrelative:stam\\views\\departments\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62DCEF00-69C8-4AF8-8FA6-8943C724795B}|stam\\stam.csproj|c:\\users\\lzamil\\desktop\\stam\\stam\\views\\departments\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{62DCEF00-69C8-4AF8-8FA6-8943C724795B}|stam\\stam.csproj|solutionrelative:stam\\views\\departments\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62DCEF00-69C8-4AF8-8FA6-8943C724795B}|stam\\stam.csproj|c:\\users\\lzamil\\desktop\\stam\\stam\\views\\departments\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{62DCEF00-69C8-4AF8-8FA6-8943C724795B}|stam\\stam.csproj|solutionrelative:stam\\views\\departments\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62DCEF00-69C8-4AF8-8FA6-8943C724795B}|stam\\stam.csproj|c:\\users\\lzamil\\desktop\\stam\\stam\\views\\departments\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{62DCEF00-69C8-4AF8-8FA6-8943C724795B}|stam\\stam.csproj|solutionrelative:stam\\views\\departments\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62DCEF00-69C8-4AF8-8FA6-8943C724795B}|stam\\stam.csproj|c:\\users\\lzamil\\desktop\\stam\\stam\\views\\departments\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{62DCEF00-69C8-4AF8-8FA6-8943C724795B}|stam\\stam.csproj|solutionrelative:stam\\views\\departments\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62DCEF00-69C8-4AF8-8FA6-8943C724795B}|stam\\stam.csproj|c:\\users\\lzamil\\desktop\\stam\\stam\\views\\account\\mystatus.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{62DCEF00-69C8-4AF8-8FA6-8943C724795B}|stam\\stam.csproj|solutionrelative:stam\\views\\account\\mystatus.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62DCEF00-69C8-4AF8-8FA6-8943C724795B}|stam\\stam.csproj|c:\\users\\lzamil\\desktop\\stam\\stam\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{62DCEF00-69C8-4AF8-8FA6-8943C724795B}|stam\\stam.csproj|solutionrelative:stam\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62DCEF00-69C8-4AF8-8FA6-8943C724795B}|stam\\stam.csproj|c:\\users\\lzamil\\desktop\\stam\\stam\\views\\account\\accessdenied.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{62DCEF00-69C8-4AF8-8FA6-8943C724795B}|stam\\stam.csproj|solutionrelative:stam\\views\\account\\accessdenied.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62DCEF00-69C8-4AF8-8FA6-8943C724795B}|stam\\stam.csproj|c:\\users\\lzamil\\desktop\\stam\\stam\\controllers\\stamprequestscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62DCEF00-69C8-4AF8-8FA6-8943C724795B}|stam\\stam.csproj|solutionrelative:stam\\controllers\\stamprequestscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62DCEF00-69C8-4AF8-8FA6-8943C724795B}|stam\\stam.csproj|c:\\users\\lzamil\\desktop\\stam\\stam\\migrations\\20250810125346_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62DCEF00-69C8-4AF8-8FA6-8943C724795B}|stam\\stam.csproj|solutionrelative:stam\\migrations\\20250810125346_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62DCEF00-69C8-4AF8-8FA6-8943C724795B}|stam\\stam.csproj|c:\\users\\lzamil\\desktop\\stam\\stam\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62DCEF00-69C8-4AF8-8FA6-8943C724795B}|stam\\stam.csproj|solutionrelative:stam\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62DCEF00-69C8-4AF8-8FA6-8943C724795B}|stam\\stam.csproj|c:\\users\\lzamil\\desktop\\stam\\stam\\controllers\\unitscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62DCEF00-69C8-4AF8-8FA6-8943C724795B}|stam\\stam.csproj|solutionrelative:stam\\controllers\\unitscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62DCEF00-69C8-4AF8-8FA6-8943C724795B}|stam\\stam.csproj|c:\\users\\lzamil\\desktop\\stam\\stam\\controllers\\sectionscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62DCEF00-69C8-4AF8-8FA6-8943C724795B}|stam\\stam.csproj|solutionrelative:stam\\controllers\\sectionscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62DCEF00-69C8-4AF8-8FA6-8943C724795B}|stam\\stam.csproj|c:\\users\\lzamil\\desktop\\stam\\stam\\controllers\\organizationalstructure.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62DCEF00-69C8-4AF8-8FA6-8943C724795B}|stam\\stam.csproj|solutionrelative:stam\\controllers\\organizationalstructure.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62DCEF00-69C8-4AF8-8FA6-8943C724795B}|stam\\stam.csproj|c:\\users\\lzamil\\desktop\\stam\\stam\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62DCEF00-69C8-4AF8-8FA6-8943C724795B}|stam\\stam.csproj|solutionrelative:stam\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62DCEF00-69C8-4AF8-8FA6-8943C724795B}|stam\\stam.csproj|c:\\users\\lzamil\\desktop\\stam\\stam\\controllers\\departmentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62DCEF00-69C8-4AF8-8FA6-8943C724795B}|stam\\stam.csproj|solutionrelative:stam\\controllers\\departmentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62DCEF00-69C8-4AF8-8FA6-8943C724795B}|stam\\stam.csproj|c:\\users\\lzamil\\desktop\\stam\\stam\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{62DCEF00-69C8-4AF8-8FA6-8943C724795B}|stam\\stam.csproj|solutionrelative:stam\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62DCEF00-69C8-4AF8-8FA6-8943C724795B}|stam\\stam.csproj|c:\\users\\lzamil\\desktop\\stam\\stam\\views\\units\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{62DCEF00-69C8-4AF8-8FA6-8943C724795B}|stam\\stam.csproj|solutionrelative:stam\\views\\units\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62DCEF00-69C8-4AF8-8FA6-8943C724795B}|stam\\stam.csproj|c:\\users\\lzamil\\desktop\\stam\\stam\\views\\units\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{62DCEF00-69C8-4AF8-8FA6-8943C724795B}|stam\\stam.csproj|solutionrelative:stam\\views\\units\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62DCEF00-69C8-4AF8-8FA6-8943C724795B}|stam\\stam.csproj|c:\\users\\lzamil\\desktop\\stam\\stam\\views\\units\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{62DCEF00-69C8-4AF8-8FA6-8943C724795B}|stam\\stam.csproj|solutionrelative:stam\\views\\units\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62DCEF00-69C8-4AF8-8FA6-8943C724795B}|stam\\stam.csproj|c:\\users\\lzamil\\desktop\\stam\\stam\\views\\units\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{62DCEF00-69C8-4AF8-8FA6-8943C724795B}|stam\\stam.csproj|solutionrelative:stam\\views\\units\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62DCEF00-69C8-4AF8-8FA6-8943C724795B}|stam\\stam.csproj|c:\\users\\lzamil\\desktop\\stam\\stam\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62DCEF00-69C8-4AF8-8FA6-8943C724795B}|stam\\stam.csproj|solutionrelative:stam\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62DCEF00-69C8-4AF8-8FA6-8943C724795B}|stam\\stam.csproj|c:\\users\\lzamil\\desktop\\stam\\stam\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{62DCEF00-69C8-4AF8-8FA6-8943C724795B}|stam\\stam.csproj|solutionrelative:stam\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62DCEF00-69C8-4AF8-8FA6-8943C724795B}|stam\\stam.csproj|c:\\users\\lzamil\\desktop\\stam\\stam\\migrations\\20250811051030_initialcreatev2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62DCEF00-69C8-4AF8-8FA6-8943C724795B}|stam\\stam.csproj|solutionrelative:stam\\migrations\\20250811051030_initialcreatev2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62DCEF00-69C8-4AF8-8FA6-8943C724795B}|stam\\stam.csproj|c:\\users\\lzamil\\desktop\\stam\\stam\\migrations\\applicationdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62DCEF00-69C8-4AF8-8FA6-8943C724795B}|stam\\stam.csproj|solutionrelative:stam\\migrations\\applicationdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\lzamil\\Desktop\\stam\\stam\\Views\\Units\\Create.cshtml",
+              "RelativeDocumentMoniker": "stam\\Views\\Units\\Create.cshtml",
+              "ToolTip": "C:\\Users\\lzamil\\Desktop\\stam\\stam\\Views\\Units\\Create.cshtml",
+              "RelativeToolTip": "stam\\Views\\Units\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-10T12:21:19.509Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\lzamil\\Desktop\\stam\\stam\\Views\\UserRequests\\Index.cshtml",
+              "RelativeDocumentMoniker": "stam\\Views\\UserRequests\\Index.cshtml",
+              "ToolTip": "C:\\Users\\lzamil\\Desktop\\stam\\stam\\Views\\UserRequests\\Index.cshtml",
+              "RelativeToolTip": "stam\\Views\\UserRequests\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-10T12:21:46.825Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UserRequestsController.cs",
+              "DocumentMoniker": "C:\\Users\\lzamil\\Desktop\\stam\\stam\\Controllers\\UserRequestsController.cs",
+              "RelativeDocumentMoniker": "stam\\Controllers\\UserRequestsController.cs",
+              "ToolTip": "C:\\Users\\lzamil\\Desktop\\stam\\stam\\Controllers\\UserRequestsController.cs*",
+              "RelativeToolTip": "stam\\Controllers\\UserRequestsController.cs*",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAxwBoAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T05:08:44.48Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ApplicationUser.cs",
+              "DocumentMoniker": "C:\\Users\\lzamil\\Desktop\\stam\\stam\\Models\\ApplicationUser.cs",
+              "RelativeDocumentMoniker": "stam\\Models\\ApplicationUser.cs",
+              "ToolTip": "C:\\Users\\lzamil\\Desktop\\stam\\stam\\Models\\ApplicationUser.cs",
+              "RelativeToolTip": "stam\\Models\\ApplicationUser.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAgwCoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T11:59:32.33Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\lzamil\\Desktop\\stam\\stam\\Views\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "stam\\Views\\Account\\Register.cshtml",
+              "ToolTip": "C:\\Users\\lzamil\\Desktop\\stam\\stam\\Views\\Account\\Register.cshtml",
+              "RelativeToolTip": "stam\\Views\\Account\\Register.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-10T12:10:22.102Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\lzamil\\Desktop\\stam\\stam\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "stam\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\lzamil\\Desktop\\stam\\stam\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "stam\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAwwFMAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T04:58:11.892Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Department.cs",
+              "DocumentMoniker": "C:\\Users\\lzamil\\Desktop\\stam\\stam\\Models\\Department.cs",
+              "RelativeDocumentMoniker": "stam\\Models\\Department.cs",
+              "ToolTip": "C:\\Users\\lzamil\\Desktop\\stam\\stam\\Models\\Department.cs",
+              "RelativeToolTip": "stam\\Models\\Department.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T11:59:54.898Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\lzamil\\Desktop\\stam\\stam\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "stam\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\lzamil\\Desktop\\stam\\stam\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "stam\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T12:02:01.643Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Section.cs",
+              "DocumentMoniker": "C:\\Users\\lzamil\\Desktop\\stam\\stam\\Models\\Section.cs",
+              "RelativeDocumentMoniker": "stam\\Models\\Section.cs",
+              "ToolTip": "C:\\Users\\lzamil\\Desktop\\stam\\stam\\Models\\Section.cs",
+              "RelativeToolTip": "stam\\Models\\Section.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T12:00:24.55Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "StampRequest.cs",
+              "DocumentMoniker": "C:\\Users\\lzamil\\Desktop\\stam\\stam\\Models\\StampRequest.cs",
+              "RelativeDocumentMoniker": "stam\\Models\\StampRequest.cs",
+              "ToolTip": "C:\\Users\\lzamil\\Desktop\\stam\\stam\\Models\\StampRequest.cs",
+              "RelativeToolTip": "stam\\Models\\StampRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T12:00:50.764Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Unit.cs",
+              "DocumentMoniker": "C:\\Users\\lzamil\\Desktop\\stam\\stam\\Models\\Unit.cs",
+              "RelativeDocumentMoniker": "stam\\Models\\Unit.cs",
+              "ToolTip": "C:\\Users\\lzamil\\Desktop\\stam\\stam\\Models\\Unit.cs",
+              "RelativeToolTip": "stam\\Models\\Unit.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T12:01:14.918Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "RequestsToExecute.cshtml",
+              "DocumentMoniker": "C:\\Users\\lzamil\\Desktop\\stam\\stam\\Views\\StampRequests\\RequestsToExecute.cshtml",
+              "RelativeDocumentMoniker": "stam\\Views\\StampRequests\\RequestsToExecute.cshtml",
+              "ToolTip": "C:\\Users\\lzamil\\Desktop\\stam\\stam\\Views\\StampRequests\\RequestsToExecute.cshtml",
+              "RelativeToolTip": "stam\\Views\\StampRequests\\RequestsToExecute.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-10T12:32:21.716Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "RequestDetails.cshtml",
+              "DocumentMoniker": "C:\\Users\\lzamil\\Desktop\\stam\\stam\\Views\\StampRequests\\RequestDetails.cshtml",
+              "RelativeDocumentMoniker": "stam\\Views\\StampRequests\\RequestDetails.cshtml",
+              "ToolTip": "C:\\Users\\lzamil\\Desktop\\stam\\stam\\Views\\StampRequests\\RequestDetails.cshtml",
+              "RelativeToolTip": "stam\\Views\\StampRequests\\RequestDetails.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-10T12:32:04.45Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "PendingApprovals.cshtml",
+              "DocumentMoniker": "C:\\Users\\lzamil\\Desktop\\stam\\stam\\Views\\StampRequests\\PendingApprovals.cshtml",
+              "RelativeDocumentMoniker": "stam\\Views\\StampRequests\\PendingApprovals.cshtml",
+              "ToolTip": "C:\\Users\\lzamil\\Desktop\\stam\\stam\\Views\\StampRequests\\PendingApprovals.cshtml",
+              "RelativeToolTip": "stam\\Views\\StampRequests\\PendingApprovals.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-10T12:31:39.006Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "MyRequests.cshtml",
+              "DocumentMoniker": "C:\\Users\\lzamil\\Desktop\\stam\\stam\\Views\\StampRequests\\MyRequests.cshtml",
+              "RelativeDocumentMoniker": "stam\\Views\\StampRequests\\MyRequests.cshtml",
+              "ToolTip": "C:\\Users\\lzamil\\Desktop\\stam\\stam\\Views\\StampRequests\\MyRequests.cshtml",
+              "RelativeToolTip": "stam\\Views\\StampRequests\\MyRequests.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAABkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-10T12:31:13.986Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\lzamil\\Desktop\\stam\\stam\\Views\\StampRequests\\Create.cshtml",
+              "RelativeDocumentMoniker": "stam\\Views\\StampRequests\\Create.cshtml",
+              "ToolTip": "C:\\Users\\lzamil\\Desktop\\stam\\stam\\Views\\StampRequests\\Create.cshtml",
+              "RelativeToolTip": "stam\\Views\\StampRequests\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-10T12:30:50.852Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Approve.cshtml",
+              "DocumentMoniker": "C:\\Users\\lzamil\\Desktop\\stam\\stam\\Views\\StampRequests\\Approve.cshtml",
+              "RelativeDocumentMoniker": "stam\\Views\\StampRequests\\Approve.cshtml",
+              "ToolTip": "C:\\Users\\lzamil\\Desktop\\stam\\stam\\Views\\StampRequests\\Approve.cshtml",
+              "RelativeToolTip": "stam\\Views\\StampRequests\\Approve.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-10T12:29:54.713Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\lzamil\\Desktop\\stam\\stam\\Views\\Sections\\Index.cshtml",
+              "RelativeDocumentMoniker": "stam\\Views\\Sections\\Index.cshtml",
+              "ToolTip": "C:\\Users\\lzamil\\Desktop\\stam\\stam\\Views\\Sections\\Index.cshtml",
+              "RelativeToolTip": "stam\\Views\\Sections\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-10T12:16:23.903Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\lzamil\\Desktop\\stam\\stam\\Views\\Sections\\Edit.cshtml",
+              "RelativeDocumentMoniker": "stam\\Views\\Sections\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\lzamil\\Desktop\\stam\\stam\\Views\\Sections\\Edit.cshtml",
+              "RelativeToolTip": "stam\\Views\\Sections\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-10T12:16:58.176Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\lzamil\\Desktop\\stam\\stam\\Views\\Sections\\Details.cshtml",
+              "RelativeDocumentMoniker": "stam\\Views\\Sections\\Details.cshtml",
+              "ToolTip": "C:\\Users\\lzamil\\Desktop\\stam\\stam\\Views\\Sections\\Details.cshtml",
+              "RelativeToolTip": "stam\\Views\\Sections\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-10T12:17:24.631Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\lzamil\\Desktop\\stam\\stam\\Views\\Sections\\Delete.cshtml",
+              "RelativeDocumentMoniker": "stam\\Views\\Sections\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\lzamil\\Desktop\\stam\\stam\\Views\\Sections\\Delete.cshtml",
+              "RelativeToolTip": "stam\\Views\\Sections\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-10T12:17:57.694Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\lzamil\\Desktop\\stam\\stam\\Views\\Sections\\Create.cshtml",
+              "RelativeDocumentMoniker": "stam\\Views\\Sections\\Create.cshtml",
+              "ToolTip": "C:\\Users\\lzamil\\Desktop\\stam\\stam\\Views\\Sections\\Create.cshtml",
+              "RelativeToolTip": "stam\\Views\\Sections\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-10T12:18:20.247Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\lzamil\\Desktop\\stam\\stam\\Views\\OrganizationalStructure\\Index.cshtml",
+              "RelativeDocumentMoniker": "stam\\Views\\OrganizationalStructure\\Index.cshtml",
+              "ToolTip": "C:\\Users\\lzamil\\Desktop\\stam\\stam\\Views\\OrganizationalStructure\\Index.cshtml",
+              "RelativeToolTip": "stam\\Views\\OrganizationalStructure\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAABdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-11T09:52:30.403Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "C:\\Users\\lzamil\\Desktop\\stam\\stam\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "stam\\Views\\Home\\Privacy.cshtml",
+              "ToolTip": "C:\\Users\\lzamil\\Desktop\\stam\\stam\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "stam\\Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-11T12:18:41.194Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\lzamil\\Desktop\\stam\\stam\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "stam\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\lzamil\\Desktop\\stam\\stam\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "stam\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-11T11:24:50.026Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Dashboard.cshtml",
+              "DocumentMoniker": "C:\\Users\\lzamil\\Desktop\\stam\\stam\\Views\\Home\\Dashboard.cshtml",
+              "RelativeDocumentMoniker": "stam\\Views\\Home\\Dashboard.cshtml",
+              "ToolTip": "C:\\Users\\lzamil\\Desktop\\stam\\stam\\Views\\Home\\Dashboard.cshtml",
+              "RelativeToolTip": "stam\\Views\\Home\\Dashboard.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABIAAAB1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-11T10:31:32.132Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\lzamil\\Desktop\\stam\\stam\\Views\\Departments\\Index.cshtml",
+              "RelativeDocumentMoniker": "stam\\Views\\Departments\\Index.cshtml",
+              "ToolTip": "C:\\Users\\lzamil\\Desktop\\stam\\stam\\Views\\Departments\\Index.cshtml",
+              "RelativeToolTip": "stam\\Views\\Departments\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-10T12:12:06.352Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\lzamil\\Desktop\\stam\\stam\\Views\\Departments\\Edit.cshtml",
+              "RelativeDocumentMoniker": "stam\\Views\\Departments\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\lzamil\\Desktop\\stam\\stam\\Views\\Departments\\Edit.cshtml",
+              "RelativeToolTip": "stam\\Views\\Departments\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-10T12:12:34.522Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\lzamil\\Desktop\\stam\\stam\\Views\\Departments\\Details.cshtml",
+              "RelativeDocumentMoniker": "stam\\Views\\Departments\\Details.cshtml",
+              "ToolTip": "C:\\Users\\lzamil\\Desktop\\stam\\stam\\Views\\Departments\\Details.cshtml",
+              "RelativeToolTip": "stam\\Views\\Departments\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-10T12:13:08.948Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\lzamil\\Desktop\\stam\\stam\\Views\\Departments\\Delete.cshtml",
+              "RelativeDocumentMoniker": "stam\\Views\\Departments\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\lzamil\\Desktop\\stam\\stam\\Views\\Departments\\Delete.cshtml",
+              "RelativeToolTip": "stam\\Views\\Departments\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-10T12:13:50.212Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\lzamil\\Desktop\\stam\\stam\\Views\\Departments\\Create.cshtml",
+              "RelativeDocumentMoniker": "stam\\Views\\Departments\\Create.cshtml",
+              "ToolTip": "C:\\Users\\lzamil\\Desktop\\stam\\stam\\Views\\Departments\\Create.cshtml",
+              "RelativeToolTip": "stam\\Views\\Departments\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-10T12:14:33.204Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "MyStatus.cshtml",
+              "DocumentMoniker": "C:\\Users\\lzamil\\Desktop\\stam\\stam\\Views\\Account\\MyStatus.cshtml",
+              "RelativeDocumentMoniker": "stam\\Views\\Account\\MyStatus.cshtml",
+              "ToolTip": "C:\\Users\\lzamil\\Desktop\\stam\\stam\\Views\\Account\\MyStatus.cshtml",
+              "RelativeToolTip": "stam\\Views\\Account\\MyStatus.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-10T12:09:52.082Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\lzamil\\Desktop\\stam\\stam\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "stam\\Views\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\lzamil\\Desktop\\stam\\stam\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "stam\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-10T12:09:17.232Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "AccessDenied.cshtml",
+              "DocumentMoniker": "C:\\Users\\lzamil\\Desktop\\stam\\stam\\Views\\Account\\AccessDenied.cshtml",
+              "RelativeDocumentMoniker": "stam\\Views\\Account\\AccessDenied.cshtml",
+              "ToolTip": "C:\\Users\\lzamil\\Desktop\\stam\\stam\\Views\\Account\\AccessDenied.cshtml",
+              "RelativeToolTip": "stam\\Views\\Account\\AccessDenied.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAABZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-10T12:08:37.83Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "StampRequestsController.cs",
+              "DocumentMoniker": "C:\\Users\\lzamil\\Desktop\\stam\\stam\\Controllers\\StampRequestsController.cs",
+              "RelativeDocumentMoniker": "stam\\Controllers\\StampRequestsController.cs",
+              "ToolTip": "C:\\Users\\lzamil\\Desktop\\stam\\stam\\Controllers\\StampRequestsController.cs",
+              "RelativeToolTip": "stam\\Controllers\\StampRequestsController.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAADAAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T05:01:27.489Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "20250810125346_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\lzamil\\Desktop\\stam\\stam\\Migrations\\20250810125346_InitialCreate.cs",
+              "RelativeDocumentMoniker": "stam\\Migrations\\20250810125346_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\lzamil\\Desktop\\stam\\stam\\Migrations\\20250810125346_InitialCreate.cs",
+              "RelativeToolTip": "stam\\Migrations\\20250810125346_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T12:53:46.412Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\lzamil\\Desktop\\stam\\stam\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "stam\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\lzamil\\Desktop\\stam\\stam\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "stam\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T12:03:29.11Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "UnitsController.cs",
+              "DocumentMoniker": "C:\\Users\\lzamil\\Desktop\\stam\\stam\\Controllers\\UnitsController.cs",
+              "RelativeDocumentMoniker": "stam\\Controllers\\UnitsController.cs",
+              "ToolTip": "C:\\Users\\lzamil\\Desktop\\stam\\stam\\Controllers\\UnitsController.cs",
+              "RelativeToolTip": "stam\\Controllers\\UnitsController.cs",
+              "ViewState": "AgIAAHoAAAAAAAAAAAAAwIgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T05:08:12.806Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "DepartmentsController.cs",
+              "DocumentMoniker": "C:\\Users\\lzamil\\Desktop\\stam\\stam\\Controllers\\DepartmentsController.cs",
+              "RelativeDocumentMoniker": "stam\\Controllers\\DepartmentsController.cs",
+              "ToolTip": "C:\\Users\\lzamil\\Desktop\\stam\\stam\\Controllers\\DepartmentsController.cs",
+              "RelativeToolTip": "stam\\Controllers\\DepartmentsController.cs",
+              "ViewState": "AgIAAHcAAAAAAAAAAAAAwIUAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T04:59:37.612Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\lzamil\\Desktop\\stam\\stam\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "stam\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\lzamil\\Desktop\\stam\\stam\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "stam\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T05:00:22.46Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "OrganizationalStructure.cs",
+              "DocumentMoniker": "C:\\Users\\lzamil\\Desktop\\stam\\stam\\Controllers\\OrganizationalStructure.cs",
+              "RelativeDocumentMoniker": "stam\\Controllers\\OrganizationalStructure.cs",
+              "ToolTip": "C:\\Users\\lzamil\\Desktop\\stam\\stam\\Controllers\\OrganizationalStructure.cs",
+              "RelativeToolTip": "stam\\Controllers\\OrganizationalStructure.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T05:00:26.1Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "SectionsController.cs",
+              "DocumentMoniker": "C:\\Users\\lzamil\\Desktop\\stam\\stam\\Controllers\\SectionsController.cs",
+              "RelativeDocumentMoniker": "stam\\Controllers\\SectionsController.cs",
+              "ToolTip": "C:\\Users\\lzamil\\Desktop\\stam\\stam\\Controllers\\SectionsController.cs",
+              "RelativeToolTip": "stam\\Controllers\\SectionsController.cs",
+              "ViewState": "AgIAAHEAAAAAAAAAAAAuwIcAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T05:00:40.223Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\lzamil\\Desktop\\stam\\stam\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "stam\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\lzamil\\Desktop\\stam\\stam\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "stam\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAB5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-11T09:42:20.996Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\lzamil\\Desktop\\stam\\stam\\Views\\Units\\Edit.cshtml",
+              "RelativeDocumentMoniker": "stam\\Views\\Units\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\lzamil\\Desktop\\stam\\stam\\Views\\Units\\Edit.cshtml",
+              "RelativeToolTip": "stam\\Views\\Units\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-10T12:20:26.161Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\lzamil\\Desktop\\stam\\stam\\Views\\Units\\Index.cshtml",
+              "RelativeDocumentMoniker": "stam\\Views\\Units\\Index.cshtml",
+              "ToolTip": "C:\\Users\\lzamil\\Desktop\\stam\\stam\\Views\\Units\\Index.cshtml",
+              "RelativeToolTip": "stam\\Views\\Units\\Index.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAqwBEAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-10T12:18:45.362Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\lzamil\\Desktop\\stam\\stam\\Views\\Units\\Details.cshtml",
+              "RelativeDocumentMoniker": "stam\\Views\\Units\\Details.cshtml",
+              "ToolTip": "C:\\Users\\lzamil\\Desktop\\stam\\stam\\Views\\Units\\Details.cshtml",
+              "RelativeToolTip": "stam\\Views\\Units\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-10T12:20:51.116Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\lzamil\\Desktop\\stam\\stam\\Views\\Units\\Delete.cshtml",
+              "RelativeDocumentMoniker": "stam\\Views\\Units\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\lzamil\\Desktop\\stam\\stam\\Views\\Units\\Delete.cshtml",
+              "RelativeToolTip": "stam\\Views\\Units\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-10T12:22:55.172Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\lzamil\\Desktop\\stam\\stam\\Program.cs",
+              "RelativeDocumentMoniker": "stam\\Program.cs",
+              "ToolTip": "C:\\Users\\lzamil\\Desktop\\stam\\stam\\Program.cs",
+              "RelativeToolTip": "stam\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T12:45:37.173Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\lzamil\\Desktop\\stam\\stam\\appsettings.json",
+              "RelativeDocumentMoniker": "stam\\appsettings.json",
+              "ToolTip": "C:\\Users\\lzamil\\Desktop\\stam\\stam\\appsettings.json",
+              "RelativeToolTip": "stam\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-10T12:45:38.406Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "20250811051030_InitialCreateV2.cs",
+              "DocumentMoniker": "C:\\Users\\lzamil\\Desktop\\stam\\stam\\Migrations\\20250811051030_InitialCreateV2.cs",
+              "RelativeDocumentMoniker": "stam\\Migrations\\20250811051030_InitialCreateV2.cs",
+              "ToolTip": "C:\\Users\\lzamil\\Desktop\\stam\\stam\\Migrations\\20250811051030_InitialCreateV2.cs",
+              "RelativeToolTip": "stam\\Migrations\\20250811051030_InitialCreateV2.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T05:10:30.592Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "ApplicationDbContextModelSnapshot.cs",
+              "DocumentMoniker": "C:\\Users\\lzamil\\Desktop\\stam\\stam\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "stam\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "ToolTip": "C:\\Users\\lzamil\\Desktop\\stam\\stam\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "RelativeToolTip": "stam\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T05:16:04.714Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

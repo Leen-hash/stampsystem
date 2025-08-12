@@ -1,0 +1,22 @@
+﻿@{
+    ViewData["Title"] = "تسجيل الدخول";
+}
+
+<h2>Log in</h2>
+
+@if (ViewBag.Error != null)
+{
+    <div class="alert alert-danger">@ViewBag.Error</div>
+}
+
+<form asp-action="Login" method="post">
+    <div class="form-group">
+        <label for="username">User name</label>
+        <input type="text" class="form-control" name="username" required />
+    </div>
+    <div class="form-group">
+        <label for="password">Password</label>
+        <input type="password" class="form-control mb-3" name="password" required />
+    </div>
+    <button type="submit" class="btn btn-primary ">Enter</button>
+</form>

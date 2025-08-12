@@ -1,0 +1,43 @@
+﻿@model s.Models.ApplicationUser
+
+<h2 class="mb-4">account status</h2>
+
+<table class="table table-bordered w-75 mx-auto text-center">
+    <tr>
+        <th>name</th>
+        <td>@Model.FullName</td>
+    </tr>
+    <tr>
+        <th>email</th>
+        <td>@Model.Email</td>
+    </tr>
+    <tr>
+        <th>department</th>
+        <td>@Model.Department</td>
+    </tr>
+    <tr>
+        <th>status</th>
+        <td>
+            @if (Model.Status == "Approved")
+            {
+                <span class="badge bg-success">approved ✅</span>
+            }
+            else if (Model.Status == "Pending")
+            {
+                <span class="badge bg-warning text-dark"> pending ⏳</span>
+            }
+            else if (Model.Status == "Rejected")
+            {
+                <span class="badge bg-danger">rejected ❌</span>
+            }
+        </td>
+    </tr>
+
+    @if (Model.Status == "Rejected")
+    {
+        <tr>
+            <th>resson of rejected</th>
+            <td>@Model.RejectionReason</td>
+        </tr>
+    }
+</table>
